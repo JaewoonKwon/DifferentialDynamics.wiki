@@ -1,0 +1,5 @@
+![git_wiki-1](https://user-images.githubusercontent.com/76988651/127434922-b1a7c6d9-6441-4fba-8680-30e36f2de5b2.png)
+![git_wiki-2](https://user-images.githubusercontent.com/76988651/127434924-c34bd028-cc91-45da-8445-a3ecdb00b451.png)
+![git_wiki-3](https://user-images.githubusercontent.com/76988651/127434925-41e316ba-703f-4636-b663-b316614ef42e.png)
+![git_wiki-4](https://user-images.githubusercontent.com/76988651/127434928-32b8fb7d-2885-4915-ab68-c91dc329bcce.png)
+![git_wiki-5](https://user-images.githubusercontent.com/76988651/127434929-1eaccfc3-d856-40f1-ad3d-377e4f39c9b7.png)
